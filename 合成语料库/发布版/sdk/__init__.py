@@ -1,0 +1,51 @@
+"""Reso Stage 2 Public SDK (stage2-spec-1.6)."""
+
+from .contracts import (
+    RETRIEVE_CONTEXT_ALLOWED_FIELDS,
+    ArchiveEntry,
+    ArchiveKind,
+    GatewayClient,
+    MemoryPlugin,
+    NearOnlyPlugin,
+    PluginTier,
+    Quadrant,
+    RetrieveContext,
+    RetrieveResult,
+)
+from .token_meter import (
+    PINNED_SHA256,
+    PINNED_THINKING_MODE,
+    PINNED_UPSTREAM_REPO,
+    PINNED_UPSTREAM_REVISION,
+    DeepSeekTokenMeter,
+    TokenMeterIntegrityError,
+    compute_archive_delta_tokens,
+    count_chat_tokens,
+    encode_chat_tokens,
+    get_default_meter,
+    verify_sdk_assets,
+)
+
+__all__ = [
+    "ArchiveEntry",
+    "ArchiveKind",
+    "DeepSeekTokenMeter",
+    "GatewayClient",
+    "MemoryPlugin",
+    "NearOnlyPlugin",
+    "PINNED_SHA256",
+    "PINNED_THINKING_MODE",
+    "PINNED_UPSTREAM_REPO",
+    "PINNED_UPSTREAM_REVISION",
+    "PluginTier",
+    "Quadrant",
+    "RETRIEVE_CONTEXT_ALLOWED_FIELDS",
+    "RetrieveContext",
+    "RetrieveResult",
+    "TokenMeterIntegrityError",
+    "compute_archive_delta_tokens",
+    "count_chat_tokens",
+    "encode_chat_tokens",
+    "get_default_meter",
+    "verify_sdk_assets",
+]

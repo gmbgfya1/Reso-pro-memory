@@ -1,0 +1,29 @@
+{
+  "schema_version": "neko-model-manifest-1.0",
+  "status": "ready",
+  "note": "已交接 BAAI/bge-small-zh-v1.5（commit 7999e1d3359715c523056ef9478215996d62a620）导出的 CPU Encoder-only 动态 INT8 ONNX 模型（图内完成 CLS pooling 与 L2 归一化）及同版本配套 WordPiece Tokenizer。整个导出、量化与验证过程未读取比赛语料，动态 INT8 量化未使用校准数据集；上游预训练语料与比赛数据的重合情况未经核验。",
+  "architecture_expected": "Encoder-only Chinese Bi-Encoder (non-autoregressive, e.g., 4-layer BERT H=512 FFN=2048 ~24M params, CLS+L2Norm output [batch, 512])",
+  "max_allowed_total_bytes": 157286400,
+  "total_bytes": 24447186,
+  "missing_assets_requested_from_lead_designer": [],
+  "files": [
+    {
+      "filename": "encoder_int8.onnx",
+      "role": "encoder_onnx_int8",
+      "upstream_repo": "BAAI/bge-small-zh-v1.5",
+      "upstream_revision": "7999e1d3359715c523056ef9478215996d62a620",
+      "calibration_data_source": "none (dynamic INT8 quantization; no calibration dataset)",
+      "bytes": 24008061,
+      "sha256": "f2c5593d6b639bbdc13e1dfc6ba5ac2845f7e783cd471514ecc0ce52bc640ad3"
+    },
+    {
+      "filename": "tokenizer.json",
+      "role": "wordpiece_tokenizer",
+      "upstream_repo": "BAAI/bge-small-zh-v1.5",
+      "upstream_revision": "7999e1d3359715c523056ef9478215996d62a620",
+      "calibration_data_source": "none (dynamic INT8 quantization; no calibration dataset)",
+      "bytes": 439125,
+      "sha256": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "runtime_fingerprint": "04bb426312b74f0a58d7c46cdbeaf78e8f793a4f43d6893a61f9af5c12f734ef",
+  "adapter_fingerprint": "6ca5e408002d0b8d5831b991a6827db97480d76b5b1dfe4863a11c11e788e564",
+  "runtime_file_sha256": {
+    "plugin.py": "cecbdab58ad6b91923b7d827047ceaafea5928f2e224b4205d8b3cdb337355e6",
+    "neko_memory/__init__.py": "a21c23e6aeac27b185a82c0dc6bb7cfb8e10faa11245d6ee4e018bc49bc695ef",
+    "neko_memory/calendar_fsm.py": "e7cf5665968042fb19c8edd51fecb91c03440321943b0cf6f8ab786ece7fcdd4",
+    "neko_memory/contract_guard.py": "4684ebc6457817705719c5a2895ec9b53ca1b5a3cab582ab7ab37db1e14cfb9c",
+    "neko_memory/core.py": "2c874b4398041fd53337adee2659730273c4adfa3f7090bea2489947499074e0",
+    "neko_memory/dense_encoder.py": "a0f062e21d6cdec893470c21426a48ae4bffd86a9118391de627c289871bc1db",
+    "neko_memory/excerpts.py": "2564e04c2231d5af75717470e6846d9c3d9cdb5b5cc5ee54e7a322f60fbfacc5",
+    "neko_memory/plugins.py": "f0e9536e1bc9869634c61cab6e8d7cdca06e451099578f9784057d0a6b8c2b7f",
+    "neko_memory/pro_ledger.py": "331fccc40dd3c6852e9a80252a0899bc7c117ce1067fe874a4326d4d884b2d18",
+    "neko_memory/pro_select.py": "f4a196073e91b036c40ca1b4b8e15236681b297775097902e3d5264750ff6977",
+    "neko_memory/pro_visibility.py": "3a100396ad4fc9bbe2d05211a7e39d02b9d2fcfd320e89b677e08480a8e76548",
+    "neko_memory/pro_write.py": "3d253f531e075a577e678a1879f7dc1b8686596030d9d57b2f65c16e27c47c19",
+    "neko_memory/quote_graph.py": "fc2be78890dc5dd4b00ad1ba5da9a3b531577a894630996b3dc3fc7171af56ef",
+    "neko_memory/sdk_bridge.py": "1eff2b05b193496edd6e1a4bab14b7397bda3491fd41cbae75337598d239f04b",
+    "neko_memory/text_utils.py": "083e99c5ded42aac0f042213c8bf8ad40ae011967e224a525362613b69088cab",
+    "models/manifest.json": "26f293d1503377df02ffa69869a2d56fb39ee517144f50b00c9520ee350fe1a2",
+    "models/encoder_int8.onnx": "f2c5593d6b639bbdc13e1dfc6ba5ac2845f7e783cd471514ecc0ce52bc640ad3",
+    "models/tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26"
+  },
+  "bge": {
+    "name": "local:bge-small-zh-v1.5",
+    "upstream_revision": "7999e1d3359715c523056ef9478215996d62a620",
+    "license": "MIT",
+    "pinned_model_card": "https://huggingface.co/BAAI/bge-small-zh-v1.5/blob/7999e1d3359715c523056ef9478215996d62a620/README.md",
+    "license_source": "https://github.com/FlagOpen/FlagEmbedding/blob/master/LICENSE",
+    "license_text_sha256": "587a673933425dbc36ec61268d3b954051b2d3ef3c9b322ede357976055ffdd5",
+    "format": "ONNX dynamic INT8, CLS pooling and L2 normalisation",
+    "dimension": 512
+  },
+  "chat": {
+    "model": "deepseek-v4.1-flash",
+    "temperature": 0,
+    "reasoning_effort": "off",
+    "stream": false,
+    "run_accounting": "prices-2.2.0",
+    "sdk_source_license": "MIT",
+    "sdk_source_license_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/314113f8a7dadb388215396ba5fbee2c610a04d6/LICENSE",
+    "sdk_license_text_sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040"
+  },
+  "project_source_license": "pending confirmation from rights holder"
+}

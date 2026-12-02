@@ -1,0 +1,4 @@
+jieba==0.42.1
+numpy==2.4.6
+onnxruntime==1.26.0
+tokenizers==0.22.2
