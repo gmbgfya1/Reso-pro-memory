@@ -1,0 +1,2 @@
+# Preserve exact file bytes across Windows/macOS/Linux for SHA-256 runtime binding
+* -text

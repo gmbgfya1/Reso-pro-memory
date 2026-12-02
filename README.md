@@ -8,4 +8,4 @@
 
 本地 BGE 服务入口为 `python -X utf8 -B -m Astra2.external_bench_adapter.embedding_service --port 18878`。网关配置 `BENCH22_LOCAL_URL=http://127.0.0.1:18878/v1`。评测器将其 `OPENAI_BASE_URL` 交给 System。BGE 以 `local:bge-small-zh-v1.5` 走 embeddings，全部对话走同一网关的 Flash。System 与评测器使用独立进程，只有评测器使用评测令牌。
 
-官方 runner 和 natural 可在 `Astra2.external_bench_adapter.harness.registered_system()` 注册范围内运行，系统名 `astra2-pro-v31p`。模型及许可见 `model-manifest.json` 与 `licenses/FlagEmbedding-LICENSE`。项目源码及其复用部分的开源许可仍由权利人确认。固定提交先提供给用户办理冻结。
+官方 runner 和 natural 可在 `Astra2.external_bench_adapter.harness.registered_system()` 注册范围内运行，系统名 `astra2-pro-v31p`。模型及许可见 `model-manifest.json` 与 `licenses/FlagEmbedding-LICENSE`。本项目源码采用根目录 `LICENSE`（MIT License）开源发布，上游模型与 SDK 许可原件详见 `licenses/` 与 `model-manifest.json`。
