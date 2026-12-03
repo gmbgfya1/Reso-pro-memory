@@ -6,11 +6,10 @@ import os
 import subprocess
 import sys
 
-from bench22 import natural, runner, systems
+from bench22 import runner, systems
 from bench22.systems import CeilingExceeded, Retrieval, System, Unavailable
 
 from .system import NAME
-from .transport import EvaluatorGateway
 
 
 def entry_env(environ):
@@ -78,7 +77,7 @@ class IsolatedSystem(System):
 
 @contextmanager
 def registered_system():
-    """Install the System and normalize official answer/judge calls in the evaluator."""
+    """Install the isolated System."""
     systems_open = []
     original_persona = runner.run_persona
 
@@ -91,24 +90,14 @@ def registered_system():
         gw.system = f"{args.system}:{persona}:{args.split}"
         return original_persona(args, release, hist, persona, items, outdir, gw, sample_ids)
 
-    class HarnessGateway(systems.Gateway):
-        def chat(self, model, messages, phase, tag="", **kwargs):
-            with self.lock:
-                if not hasattr(self, "_evaluator_gateway"):
-                    self._evaluator_gateway = EvaluatorGateway(self)
-                return self._evaluator_gateway.chat(model, messages, phase, tag, **kwargs)
-
-    originals = runner.Gateway, natural.Gateway
     if NAME in systems.REGISTRY:
         raise RuntimeError("Astra-2 System is already registered")
     systems.REGISTRY[NAME] = make
-    runner.Gateway = natural.Gateway = HarnessGateway
     runner.run_persona = run_persona
     try:
         yield
     finally:
         runner.run_persona = original_persona
-        runner.Gateway, natural.Gateway = originals
         del systems.REGISTRY[NAME]
         for system in systems_open:
             system.close()
